@@ -1,0 +1,143 @@
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #080b14;
+  color: #fff;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  border: 1px solid #29243f;
+  border-radius: 18px;
+  background: #111321;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+}
+
+.auth-logo {
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.auth-card h1 {
+  text-align: center;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.auth-subtitle,
+.auth-footer {
+  text-align: center;
+  color: #a5a5b5;
+  font-size: 13px;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 28px 0 22px;
+}
+
+.auth-tabs button {
+  flex: 1;
+  padding: 11px;
+  border: 1px solid #38334d;
+  border-radius: 8px;
+  background: transparent;
+  color: #c5c2d2;
+}
+
+.auth-tabs button.active {
+  background: #a78bfa;
+  color: #100d1b;
+  border-color: #a78bfa;
+  font-weight: bold;
+}
+
+.auth-field {
+  margin-bottom: 17px;
+}
+
+.auth-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #d4d1df;
+}
+
+.auth-field input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #38334d;
+  border-radius: 8px;
+  background: #0b0d19;
+  color: white;
+  outline: none;
+}
+
+.auth-field input:focus {
+  border-color: #a78bfa;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #a78bfa;
+  color: #100d1b;
+  font-weight: bold;
+}
+
+.auth-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  color: #ff7777;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.auth-footer {
+  margin-top: 25px;
+}
+
+.auth-light {
+  background: #f1f5f9;
+  color: #172033;
+}
+
+.auth-light .auth-card {
+  background: white;
+  border-color: #dce3ed;
+}
+
+.auth-light .auth-field label {
+  color: #334155;
+}
+
+.auth-light .auth-field input {
+  background: #f8fafc;
+  color: #172033;
+  border-color: #cbd5e1;
+}
+
+.auth-light .auth-tabs button {
+  color: #334155;
+  border-color: #cbd5e1;
+}
+
+.auth-light .auth-tabs button.active {
+  background: #35608c;
+  color: white;
+  border-color: #35608c;
+}
