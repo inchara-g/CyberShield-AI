@@ -104,7 +104,7 @@ useEffect(() => {
     }
 
     try {
-      const response = await fetch('http://localhost:5000/api/auth/me', {
+     const response = await fetch('https://cybershield-ai-a1qx.onrender.com/api/auth/me', {
         headers: {
           Authorization: `Bearer ${authToken}`,
         },
@@ -351,7 +351,7 @@ const fetchScanHistory = useCallback(async () => {
   if (!authToken) return
 
   try {
-    const response = await fetch('http://localhost:5000/api/scans', {
+    const response = await fetch('https://cybershield-ai-a1qx.onrender.com/api/scans', {
       headers: {
         Authorization: `Bearer ${authToken}`,
       },
@@ -414,7 +414,7 @@ useEffect(() => {
     setSelectedScan(null)
 
     try {
-      const response = await fetch('http://localhost:5000/api/analyze', {
+      const response = await fetch('https://cybershield-ai-a1qx.onrender.com/api/analyze', {
         method: 'POST',
         headers: {
   'Content-Type': 'application/json',
@@ -446,7 +446,7 @@ useEffect(() => {
 
    try {
   const response = await fetch(
-    `http://localhost:5000/api/scans/${scanId}`,
+    `https://cybershield-ai-a1qx.onrender.com/api/scans/${scanId}`,
     {
       headers: {
         Authorization: `Bearer ${authToken}`,
@@ -475,7 +475,7 @@ useEffect(() => {
 
     try {
       const response = await fetch(
-  `http://localhost:5000/api/scans/${scanId}`,
+ `https://cybershield-ai-a1qx.onrender.com/api/scans/${scanId}`,
   {
     method: 'DELETE',
     headers: {
